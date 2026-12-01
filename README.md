@@ -29,7 +29,7 @@ All planning, specs, migrations, and dev scripts live in **[docs/](docs/)**:
 | [docs/TASKS.md](docs/TASKS.md) | Agent task queue |
 | [docs/TAILOR-EDIT.md](docs/TAILOR-EDIT.md) | Job tailor + Documents Edit / Match |
 | [docs/AUTH.md](docs/AUTH.md) | Supabase auth + proxy setup |
-| [docs/supabase/migrations/](docs/supabase/migrations/) | Database migrations |
+| [supabase/migrations/](supabase/migrations/) | Database migrations |
 
 **Runtime layout:** `app/`, `components/`, `lib/`, `proxy.ts`, `store/`, `types/`  
 **Framework:** Next.js 16

@@ -27,7 +27,7 @@ This is the audit trail for the "Sprout-class" work. Every row below was verifie
 | Per-ATS pricing (1 credit public form, 3 account portal) | `lib/apply/credit-cost.ts` + `estimateApplyComplexity` in `lib/apply/types.ts` |
 | Ledger math (monthly grant windows, remaining, can-afford) | `lib/credits/ledger.ts` |
 | Monthly mint + cron | `lib/credits/mint.ts`, `app/api/cron/credit-mint/route.ts`, `monthlyGrantFor` |
-| Atomic debit (no overspend race) | `debit_credits()` RPC in `docs/supabase/migrations/028_credits.sql` + `lib/credits/service.ts` (`debitCreditsAtomic`) |
+| Atomic debit (no overspend race) | `debit_credits()` RPC in `supabase/migrations/028_credits.sql` + `lib/credits/service.ts` (`debitCreditsAtomic`) |
 | Debit wired into apply | `lib/apply/queue.ts` (gated on `CREDITS_ENABLED=1`) |
 | Balance UI | `lib/credits/format.ts`, `components/credits/CreditBalanceCard.tsx`, rendered in `app/dashboard/settings/page.tsx` |
 | Tests | `lib/credits/__tests__/{ledger,mint,format}.test.ts`, `lib/apply/__tests__/credit-cost.test.ts` |
@@ -82,8 +82,8 @@ This is the audit trail for the "Sprout-class" work. Every row below was verifie
 
 ## 6. Migrations (both **UNAPPLIED** — the main blocker)
 
-- `docs/supabase/migrations/028_credits.sql` — `credit_grants`, `credit_usages`, unique index, `debit_credits()` RPC.
-- `docs/supabase/migrations/029_linkedin_referrals.sql` — `linkedin_connections`, `referral_contacts`, `referral_outreach`.
+- `supabase/migrations/028_credits.sql` — `credit_grants`, `credit_usages`, unique index, `debit_credits()` RPC.
+- `supabase/migrations/029_linkedin_referrals.sql` — `linkedin_connections`, `referral_contacts`, `referral_outreach`.
 
 Apply against project **`wsbbgznobxhjefaqbniv`** (HIRE/Nami Supabase account). The `sbp_` token in `~/.cursor/mcp.json` belongs to the King CMS account and **cannot** touch this project (verified: 403).
 

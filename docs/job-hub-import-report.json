@@ -1,0 +1,1347 @@
+{
+  "generatedAt": "2026-11-10T15:43:39.908Z",
+  "sources": {
+    "trackerRows": 47,
+    "applicationRecords": 36,
+    "packageDirs": 51
+  },
+  "summary": {
+    "totalRecords": 56,
+    "byStatus": {
+      "applied": 18,
+      "rejected": 4,
+      "bookmarked": 3,
+      "applying": 31
+    },
+    "unconfirmed": 14,
+    "needsHuman": 19,
+    "needsReview": 2,
+    "followUpsDue": [
+      {
+        "company": "Recidiviz",
+        "role": "Data Analyst (Entry-Level)",
+        "due": "2026-11-12"
+      },
+      {
+        "company": "Prelim",
+        "role": "Software Engineer, Product",
+        "due": "2026-11-15"
+      },
+      {
+        "company": "Tabbed",
+        "role": "Junior QA Engineer",
+        "due": "2026-11-17"
+      }
+    ],
+    "missingPackages": [
+      {
+        "company": "Self Financial",
+        "role": "Associate Software Engineer (UI)"
+      },
+      {
+        "company": "Ontic",
+        "role": "Associate Software Engineer Full Stack"
+      },
+      {
+        "company": "Vestwell",
+        "role": "Associate, Software Engineer"
+      },
+      {
+        "company": "Torc Robotics",
+        "role": "Systems Engineer I Test Automation"
+      },
+      {
+        "company": "L3Harris",
+        "role": "Associate Software Engineer"
+      },
+      {
+        "company": "Raytheon",
+        "role": "Software Engineer I EO/IR"
+      },
+      {
+        "company": "Null Labs",
+        "role": "Junior Software Engineer"
+      },
+      {
+        "company": "Empower Pharmacy",
+        "role": "Software Engineer (new grad / early career)"
+      },
+      {
+        "company": "Amplify",
+        "role": "Software Engineering Intern (Summer 2027)"
+      },
+      {
+        "company": "Leidos",
+        "role": "IT Desktop Engineering Intern"
+      },
+      {
+        "company": "Veolia Group",
+        "role": "Environmental Technician"
+      },
+      {
+        "company": "Black Canyon Consulting, LLC",
+        "role": "Junior/Mid Full Stack Software Engineer"
+      },
+      {
+        "company": "PerfectServe, Inc.",
+        "role": "Mobile Developer I"
+      },
+      {
+        "company": "PerfectServe, Inc.",
+        "role": "Junior QA Engineer"
+      }
+    ],
+    "unmapped": [
+      {
+        "company": "Raytheon",
+        "role": "Software Engineer I EO/IR",
+        "statusText": "skipped"
+      },
+      {
+        "company": "Defense Unicorns",
+        "role": "Associate Software Engineer",
+        "statusText": "skipped — listing dead"
+      }
+    ]
+  },
+  "records": [
+    {
+      "company": "Self Financial",
+      "role": "Associate Software Engineer (UI)",
+      "status": "applied",
+      "arkStatus": "applied",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Ontic",
+      "role": "Associate Software Engineer Full Stack",
+      "status": "rejected",
+      "arkStatus": "rejected (Ashby email 2026-10-13 09:36 CT — moving forward with other applicants)",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Vestwell",
+      "role": "Associate, Software Engineer",
+      "status": "applied",
+      "arkStatus": "applied",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Torc Robotics",
+      "role": "Systems Engineer I Test Automation",
+      "status": "applied",
+      "arkStatus": "applied",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "L3Harris",
+      "role": "Associate Software Engineer",
+      "status": "applied",
+      "arkStatus": "applied",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Raytheon",
+      "role": "Software Engineer I EO/IR",
+      "status": "bookmarked",
+      "arkStatus": "skipped",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": true,
+      "hubFlags": [
+        "skipped"
+      ],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Canonical",
+      "role": "Junior Software Developer — Observability (job 7455729)",
+      "status": "applying",
+      "arkStatus": "**prepared, resume attached, NOT yet submitted** — Canonical's form requires 3 high-school performance questions (math dropdown, native-language dropdown, rationale/evidence text) that only he can answer; no HS records in answer bank/memory. Form parked with everything else filled. **Update 2026-10-11:** confirmed NOTHING was ever submitted — Gmail search 2026-10-11 (both accounts, 3 days) found zero Canonical confirmation emails; the Oct 8 5:45 PM attempt and Oct 10 2:53 PM attempt both died on the bot-gated submit button with no confirmation. Posting verified LIVE 2026-10-11 (correct slug `/canonicaljobs/`; the `/canonical/` 404 caused the false \"closed\" scare). Resume RE-TAILORED from his canonical master → `Sharif_Ahmed_Resume_Canonical_v2.pdf` (Python/Go first, observability angle, AI workflow, merged certs). **Status: form 100% pre-filled 2026-10-11 ~11:56 AM CT, awaiting HIS attach (v2 resume) + click** — browser runtime blocks file uploads, so the resume attach needs his hands. Tracker row corrected from \"likely submitted\".",
+      "channel": null,
+      "applyUrl": "https://job-boards.greenhouse.io/canonicaljobs/jobs/7455729",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "no range posted — $85,000 entered per his standing rule",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": false,
+        "packageDir": "2026-10-08-canonical"
+      },
+      "source": "both"
+    },
+    {
+      "company": "NetHope",
+      "role": "Humanitarian AI Research Fellowship — AI Systems & Localization",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — portal closed early** — Box form (nethope.app.box.com/f/0377bdadf36e4b74b2f244fe07cd9f9b) shows \"no longer accepting submissions\" as of 2026-10-08 ~10:40 PM CT; NetHope reserved the right to select before the Oct 9 deadline",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": "2026-10-08-nethope"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Southern Scripts",
+      "role": "Manual QA Engineer (Req 1584, posted Oct 6)",
+      "status": "applying",
+      "arkStatus": "**prepared & verified live, NOT yet submitted** — ADP portal requires identity verification code sent to his email; detached run couldn't complete the protected code fill (no user approval available); parked browser task resumes when he supplies a fresh code",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-07-southernscripts"
+      },
+      "source": "both"
+    },
+    {
+      "company": "SitScape",
+      "role": "Junior Software Engineer",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-06 (Wellfound \"SUCCESS! YOUR APPLICATION HAS BEEN SENT.\", no ref #)",
+      "channel": null,
+      "applyUrl": "https://wellfound.com/jobs/3471492-junior-software-engineer",
+      "appliedAt": "2026-10-06",
+      "followUpAt": null,
+      "compensation": "$60,000–$95,000 posted; entered **$77,500** (middle of range, his rule)",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": false,
+        "packageDir": "2026-10-06-sitscape"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Astraea",
+      "role": "QA Engineer (contract)",
+      "status": "applying",
+      "arkStatus": "**prepared** 2026-10-06 — needs his YC account sign-in/email verification to submit",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$25K–$75K posted (contract range). Salary rule midpoint → **$50,000** if the form asks.",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": "2026-10-06-astraea"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Mitratech",
+      "role": "Software Engineer I – AssureHire (Go)",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-05 (Greenhouse confirmation page, no ref #) — email confirmation also received 2026-10-05",
+      "channel": null,
+      "applyUrl": "https://job-boards.greenhouse.io/mitratech/jobs/8060928",
+      "appliedAt": "2026-10-05",
+      "followUpAt": null,
+      "compensation": "$65,000–$75,000",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": false,
+        "packageDir": "2026-10-05-mitratech"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Quora",
+      "role": "Software Engineer, New Grad — Machine Learning Platform",
+      "status": "rejected",
+      "arkStatus": "**rejected** 2026-10-08 (Ashby email from Quora Recruiting, ~00:00 CDT)",
+      "channel": null,
+      "applyUrl": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$97,600–$139,000",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": false,
+        "packageDir": "2026-10-04-quora"
+      },
+      "source": "both"
+    },
+    {
+      "company": "OppFi",
+      "role": "Software Engineer I",
+      "status": "rejected",
+      "arkStatus": "**rejected** 2026-11-06 (Greenhouse email from OppFi Recruiting — moved forward with other applicants)",
+      "channel": null,
+      "applyUrl": "https://job-boards.greenhouse.io/opploans/jobs/8011770003",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$85,600–$128,400",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": false,
+        "packageDir": "2026-10-04-oppfi"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Defense Unicorns",
+      "role": "Associate Software Engineer",
+      "status": "bookmarked",
+      "arkStatus": "skipped — listing dead",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": true,
+      "hubFlags": [
+        "skipped"
+      ],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": false,
+        "packageDir": "2026-10-04-defense-unicorns"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "PerfectServe",
+      "role": "Junior QA Engineer",
+      "status": "applying",
+      "arkStatus": "**prepared, form filled, NOT yet submitted** — parked for his input: this Greenhouse form carries the SAME two required free-text questions as yesterday's Mobile Developer I form (1) \"In your own words, why do you want to work for PerfectServe?\" — QA-voiced suggested text ready for his approval; (2) \"Just for fun, please share what favorite food is and how do you like it best prepared!\" — only he knows. One reply from him unlocks BOTH PerfectServe submissions. Nothing committed externally; no non-compete question, no login, invisible reCAPTCHA only",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-17-perfectserve-qa"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "PerfectServe",
+      "role": "Mobile Developer I",
+      "status": "applying",
+      "arkStatus": "**prepared, form filled, NOT yet submitted** — parked for his input: the browser task correctly stopped at TWO required free-text questions with no answer-bank truth (1) \"In your own words, why do you want to work for PerfectServe?\" — suggested text from his cover letter ready for his approval; (2) \"Just for fun, please share what favorite food is and how do you like it best prepared!\" — only he knows. Once he answers, paste + reCAPTCHA + Submit. Nothing committed externally; no non-compete question, no login on this form",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-16-perfectserve"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Corporate Tools",
+      "role": "Junior Software Engineer",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — browser task FAILED on their JS apply form** (~35 min, no confirmation observed, nothing committed). Parked for him: ~2-min submit at the direct apply link with the cover letter pasted (they explicitly don't want a resume)",
+      "channel": "direct",
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "\"Up to $75,000/year\" posted → **$75,000** planned (their stated cap; entering above it would be tone-deaf; standing-rule $85K fallback applies only when no range posted)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-14-corporatetools"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Null Labs",
+      "role": "Junior Software Engineer",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — BLOCKED at Wellfound sign-in** (no session; no login attempted per boundaries). Materials intact since 10-11",
+      "channel": "startup-board",
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$45K–$100K + equity → **$72,500** planned (midpoint, his rule)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "both"
+    },
+    {
+      "company": "Black Canyon Consulting",
+      "role": "Junior/Mid Full Stack Software Engineer",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-13 ~08:31 CT (Greenhouse confirmation page, no ref #)",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": "2026-10-13",
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-13-blackcanyon"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Granum",
+      "role": "Customer Support Specialist (T1)",
+      "status": "rejected",
+      "arkStatus": "**REJECTED 2026-10-28** (Granum email 09:00 CT — role filled, moved forward with other candidates; applied 2026-10-12)",
+      "channel": null,
+      "applyUrl": "https://job-boards.greenhouse.io/granum/jobs/8811175002 (Greenhouse; anonymous, no account created)",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "posted US $55,000–$60,000 → **$57,500** (midpoint, his rule) entered in salary field",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-12-granum"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Waymark",
+      "role": "Junior Software Engineer",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-10 ~08:21 CT (Greenhouse confirmation page, no ref #)",
+      "channel": null,
+      "applyUrl": "https://job-boards.greenhouse.io/waymark/jobs/4711827005 (discovered via Wellfound listing https://wellfound.com/jobs/4447483-junior-software-engineer)",
+      "appliedAt": "2026-10-10",
+      "followUpAt": null,
+      "compensation": "posted tiers by metro — Abilene TX unlisted; closest Texas tier (Dallas/Fort Worth) $85,000–$110,000 → **$97,500** (midpoint, his rule) if a salary field appears. Wellfound forms typically don't ask.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-10-waymark"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Tarpon Health",
+      "role": "Junior Software Engineer — AI Solutions (Gusto posting ed46c096-21f8-4d95-9ee8-6eb19d73733d)",
+      "status": "applying",
+      "arkStatus": "**prepared, verified live, NOT yet submitted** — parked for him: 3 browser submission attempts all stalled on the Gusto application form after 2–3 field fills; nothing committed externally. He can submit in ~1 min: apply link + both PDFs + answer sheet in ARK record",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$75,000 planned (midpoint of posted $60,000–$90,000, his standing rule)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-09-tarponhealth"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Hungryroot",
+      "role": "Systems Operations Analyst",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-19 ~08:16 CT (Greenhouse confirmation page, no ref #)",
+      "channel": "direct",
+      "applyUrl": "https://job-boards.greenhouse.io/hungryroot/jobs/6223549004 (Greenhouse inline form, no account/login required)",
+      "appliedAt": "2026-10-19",
+      "followUpAt": null,
+      "compensation": "$70,000–$90,000 posted → $80,000 midpoint rule value, but the form had NO salary field, so nothing was entered",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-19-hungryroot"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Rinse",
+      "role": "Software Engineer",
+      "status": "applying",
+      "arkStatus": "**draft ready — NOT yet submitted** — Gmail draft created 2026-10-20 ~08:28 CT in sharifahmed.dev@gmail.com (id r5040928853888835379, both PDFs attached, exact approved body) — he sends with one tap, or approves the pending send card (one only, NOT both)",
+      "channel": "direct",
+      "applyUrl": "email only — jobs@rinse.com",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$80,000–$200,000 posted → **$140,000 midpoint** per field rule, stated in the email body",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-20-rinse"
+      },
+      "source": "both"
+    },
+    {
+      "company": "SerpApi",
+      "role": "Junior Fullstack Engineer",
+      "status": "applying",
+      "arkStatus": "**draft ready — NOT yet submitted** — Gmail draft created 2026-10-21 ~08:40 CT in sharifahmed.dev@gmail.com (id r6756555175384770304, both PDFs attached, exact approved body) — he sends with one tap",
+      "channel": "direct",
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$80K–$100K/year + profit share posted on the live careers page → **$90,000** midpoint stated in the email body (his rule). NOTE: the HN thread text said \"$150K–$180K a year 1099\" — the LIVE posting supersedes it; HN figure treated as stale.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-21-serpapi"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Algolia",
+      "role": "Junior Developer Support Engineer",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — posting DEAD on official board** — verified live 2026-10-22 ~09:13 CT: exact-title search on algolia.com/careers returned zero results; full browse of all 34 live roles (all departments) surfaced no Junior Developer Support Engineer or any remote-US developer-support role. Aggregator copies (startup.jobs, Built In Austin/Chicago, careeratlas, career.io) are stale. Tailored materials built and parked unused (see below)",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-22-algolia"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Empower Pharmacy",
+      "role": "Software Engineer (new grad / early career)",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — posting DEAD** — verified 2026-10-22 ~09:40 CT on careers.empowerpharmacy.com (official): 4 SWE postings live, ALL require 4–10+ yrs (Full Stack 4+, Senior ×2 5+, Staff 10+) — none new-grad/early-career. The 10-06 HN post pointed to a since-removed or never-listed posting. Level mismatch on the live roles.",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Amplify",
+      "role": "Software Engineering Intern (Summer 2027)",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — INELIGIBLE** — verified LIVE on jobs.ashbyhq.com/amplify 2026-10-22 ~09:44 CT; requires CURRENT enrollment in a degree program AND returning to school Fall 2027. A May 2025 graduate cannot truthfully apply.",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Leidos",
+      "role": "IT Desktop Engineering Intern",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — INELIGIBLE** — verified LIVE on careers.leidos.com 2026-10-22 ~09:46 CT; requires \"Currently enrolled in a degree program.\" Recent graduates not eligible.",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Blue Yonder",
+      "role": "Software Engineer I (Retail Planning, Dallas TX hybrid)",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — aggregator posting FAILED official-site verification** — browser task 2026-10-23 ~08:25 CT on careers.blueyonder.com: the described posting (Retail Planning team, ML/operations research, microservices/Azure/Kafka/Spring Boot, $90,821–$143,896) is NOT live. Only SWE I in the Dallas area is a materially different posting: \"Software Engineer I (Java Required)\", Coppell TX, Job ID 263368 — generic Java/Python, no Retail Planning/ML/OR/microservices/Azure/Kafka/Spring Boot, salary $85,788–$108,212, requires 2–3 yrs professional experience (his: ~1 yr + projects). No application started: no form, no uploads, no account. Tailored materials parked unused (see below)",
+      "channel": "aggregator",
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "(posted range from official posting → middle entered; his rule)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-23-blueyonder"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Happy Returns",
+      "role": "Platform Software Engineer (Remote US)",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — Wellfound posting CLOSED** — browser task 2026-10-23 ~08:50 CT: jobs/4028977 returns HTTP 410 \"This job is no longer available. This listing has closed.\" A different open posting exists (\"Platform Software Engineer\", job 4875310, Santa Monica) but is materially different: remote limited to Georgia only, \"1 year of exp\", no salary — not a fit (he's in Texas). No application started: no form, no uploads, no account. Tailored materials parked unused (see below)",
+      "channel": "startup-board",
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$116K–$140K/year posted (per remoterocketship mirror; Wellfound listing to confirm) → **$128,000** midpoint (his rule)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-23-happyreturns"
+      },
+      "source": "both"
+    },
+    {
+      "company": "CommonLit",
+      "role": "Junior Software Engineer (Ruby on Rails)",
+      "status": "applying",
+      "arkStatus": "**skipped — posting CLOSED, not submitted** — CORRECTION: the live browser (Chromium, 2026-10-24 ~08:16 + 08:22 CT) returned Lever 404 for the posting on every visit, and CommonLit's current careers system (commonlit.pinpointhq.com) lists zero roles. The earlier \"verified live\" claim rested on a cached text fetch and is withdrawn. Materials parked unused; do NOT apply to this posting unless CommonLit republishes it",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$85,000–$100,000 posted → desired salary per his field rule: $92,500 (midpoint)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-24-commonlit"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Radicle Health",
+      "role": "Technical Support Specialist",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-25 (Greenhouse confirmation page, no ref #) — morning run prepared it and verified it live; the submit completed in the afternoon after the user approved the file-upload approval card. Confirmation: \"Thank you for applying. Your application has been received. If there is a fit, someone will be getting back to you.\" Confirmation URL: https://job-boards.greenhouse.io/radiclehealth/jobs/5261645007/confirmation. No confirmation email found in sharifahmed.dev at post-submit check (page did not promise one)",
+      "channel": "direct",
+      "applyUrl": null,
+      "appliedAt": "2026-10-25",
+      "followUpAt": null,
+      "compensation": "$55,000–$65,000 posted. Midpoint per his field rule = $60,000, but the form has NO salary field, so no salary value was entered.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-25-radiclehealth"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Vultr",
+      "role": "Technical Support Specialist",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-26 ~12:22 CT — approval card granted, browser task completed with Ashby confirmation page \"Success / Your application was successfully submitted.\" (no confirmation number or reference ID shown; page did not mention a confirmation email). Do NOT resubmit (Ashby limits: 2 applications in 30 days; no re-apply to same role within 60 days)",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": "2026-10-26",
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-26-vultr"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Xpert Development LLC",
+      "role": "Junior Software Engineer",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-27 ~11:51 AM CT — Dover confirmation page \"Thanks for applying!\" (plus \"Check out similar jobs at more companies\" + \"View Jobs\" button; no confirmation number shown; URL unchanged). Submitted exactly once (duplicate unsubmitted form on another tab closed without submitting). The mid-morning pause (browser task closed ~08:14 CT awaiting decisions after a status-report request told it to report only) was resolved when the file-upload approval was granted and the resumed task completed the submit with the resume only and the optional field blank. Resume Sharif_Ahmed_Resume_Xpert.pdf attached via \"Autofill from resume\" (shown in the Resume field too); cover letter NOT attached — Dover provides only one document slot, no separate cover-letter field. Cloudflare check cleared \"Success!\" on the third attempt. No non-compete question, no sign-in, no code. **Do NOT resubmit**",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": "2026-10-27",
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-27-xpert"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Retell AI",
+      "role": "Support Engineer (Contract)",
+      "status": "applied",
+      "arkStatus": "**SUBMITTED exactly once, 2026-10-28 ~10:02 AM CT** — YC \"Apply to Retell AI\" dialog (browser-task:ea48ad4d-a3ff-535d-9848-5faece6ab682, completed after file-upload approval granted). Confirmation: \"Thank you for applying.\" — \"Your application to Retell AI has been received.\" No confirmation email mentioned on the dialog. Do NOT resubmit. Day-7 follow-up due 2026-11-04 if no response",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": "2026-10-28",
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-28-retell"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "The College Board",
+      "role": "Software Engineer 1 (New Grad)",
+      "status": "applying",
+      "arkStatus": "**NOT submitted — posting DEAD on official board** — live browser 2026-10-28 on collegeboard.wd1.myworkdayjobs.com: exact-title search \"Software Engineer 1 (New Grad)\" → 0 JOBS FOUND. Built In (published 2026-02-13) + MIT mirrors are stale. Materials parked unused; do NOT apply unless it reposts",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-28-collegeboard"
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Mashura LLC",
+      "role": "Software Engineer",
+      "status": "applying",
+      "arkStatus": "**RE-ATTEMPTED, NOT yet submitted — stalled AGAIN at the resume-upload approval card** (browser-task:9bf492f8-db32-5036-99ca-eaff329d5f86; card pending since ~08:10 CT, second straight day on the same gate; yesterday's task window is gone, no confirmation email exists, so this is a fresh single attempt, not a duplicate)",
+      "channel": null,
+      "applyUrl": "https://job-boards.greenhouse.io/mashurallc/jobs/4457970009",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "No salary range posted → **$85,000** planned (his fallback rule) IF a salary field appears on the form. No salary field confirmed yet — the browser task had not reported form fields before stalling at upload.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-30-mashura"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Synthesis Health",
+      "role": "Associate IT & Security Engineer",
+      "status": "applying",
+      "arkStatus": "**PREPARED, browser submission task in flight** (browser-task:9b7e2caa-b08a-57d3-8473-ea583788bf67, launched 2026-10-31) — NOT confirmed submitted until that task reports an on-screen confirmation; do NOT resubmit if it completes",
+      "channel": "direct",
+      "applyUrl": "https://job-boards.greenhouse.io/synthesishealth/jobs/4748081005",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$65,000–$80,000 posted → **$72,500** midpoint per his rule, IF a salary field appears on the form.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-31-synthesishealth"
+      },
+      "source": "both"
+    },
+    {
+      "company": "PrairieLearn",
+      "role": "Full-Stack Software Engineer",
+      "status": "applying",
+      "arkStatus": "**PREPARED, browser submission task in flight** (browser-task:3e91ed13-2fc9-59ec-8411-807a03d02bc6, launched 2026-11-01) — NOT confirmed submitted until that task reports an on-screen confirmation; do NOT resubmit if it completes",
+      "channel": "direct",
+      "applyUrl": "https://jobs.ashbyhq.com/prairielearn/ee6fdbc3-1c3a-4fa3-bb3f-13ddab449baf",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$100,000–$180,000 posted → **$140,000** midpoint per his rule, IF a salary field appears on the form. Benefits per posting: stock options 0.5%–1.5%, unlimited PTO, flexible hours.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-01-prairielearn"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Recidiviz",
+      "role": "Data Analyst (Entry-Level)",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-11-05 ~08:23 AM CT (Greenhouse on-screen confirmation: \"Thank you for applying! We've got your application in hand — all set for now.\"; confirmation page https://job-boards.greenhouse.io/recidiviz/jobs/4717510006/confirmation)",
+      "channel": "direct",
+      "applyUrl": "https://job-boards.greenhouse.io/recidiviz/jobs/4717510006",
+      "appliedAt": "2026-11-05",
+      "followUpAt": "2026-11-12",
+      "compensation": "$85,000 flat (standardized, non-negotiable per the posting) → **$85,000** if a salary field appears on the form.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-05-recidiviz"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Orbis",
+      "role": "Research Engineer, AI (Entry-Level)",
+      "status": "applying",
+      "arkStatus": "**prepared, verified live, NOT yet submitted — BLOCKED on his full home address** — browser task (08:12–08:14 CT) confirmed the posting live + form present, then stopped before submitting: required full street address + ZIP, which is an open TODO in the answer bank and cannot be invented. Resolved since from the bank/record: prior/relative Orbis employment No; years of relevant experience 1; active security clearance No (never granted); technical-assessment willingness Yes (his to confirm). One reply from him (street address + ZIP + assessment confirmation) unlocks the submit.",
+      "channel": "direct",
+      "applyUrl": "https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "No range posted → **$85,000** fallback per his rule, IF a salary field appears on the form.",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-05-orbis"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Prelim",
+      "role": "Software Engineer, Product",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-11-08 ~08:28 AM CT — YC dialog on-screen confirmation: \"Thank you for applying.\" / \"Your application to Prelim has been received.\" (role + \"$140K - $160K\" shown). YC confirmation email received 11-08 08:28 CT (workatastartup@ycombinator.com). Submitted exactly once; earlier Submit clicks were validation-blocked (missing required interests field) and submitted nothing. Do NOT resubmit. Day-7 follow-up due 2026-11-15 if no response",
+      "channel": "startup-board",
+      "applyUrl": "https://www.ycombinator.com/companies/prelim/jobs/Qa7uoCU-software-engineer-product",
+      "appliedAt": "2026-11-08",
+      "followUpAt": "2026-11-15",
+      "compensation": "$140K–$160K posted → $150,000 midpoint per his rule (NOT entered — dialog has no salary field)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-08-prelim"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Veolia Group",
+      "role": "Environmental Technician",
+      "status": "bookmarked",
+      "arkStatus": "**CLOSED 11-09 — role cancelled** (SmartRecruiters email 2026-11-09 11:26 CT from Daniel Traylor, Veolia Gas Trade Hungary Zrt.: \"the business unit has decided to cancel this role\"; profile kept in talent pool for future roles)",
+      "channel": null,
+      "applyUrl": null,
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": null,
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [
+        "closed"
+      ],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "tracker"
+    },
+    {
+      "company": "Tabbed",
+      "role": "Junior QA Engineer",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-11-10 ~09:27 AM CT — Ashby on-screen confirmation: \"Success — Your application was successfully submitted. We'll contact you if there are next steps.\" No confirmation or reference number displayed. Submitted exactly once. Do NOT resubmit. Day-7 follow-up due 2026-11-17 if no response",
+      "channel": null,
+      "applyUrl": "https://jobs.ashbyhq.com/tabbed/f9f9550b-620a-4ef0-8977-a8fe2f236b37",
+      "appliedAt": "2026-11-10",
+      "followUpAt": "2026-11-17",
+      "compensation": "$60,000–$80,000 posted → $70,000 midpoint per his rule (NOT entered — Ashby form has no salary field)",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-10-tabbed"
+      },
+      "source": "both"
+    },
+    {
+      "company": "Black Canyon Consulting, LLC",
+      "role": "Junior/Mid Full Stack Software Engineer",
+      "status": "applied",
+      "arkStatus": "**submitted** 2026-10-13 ~08:31 CT (Greenhouse confirmation page, no ref #)",
+      "channel": null,
+      "applyUrl": "https://job-boards.greenhouse.io/blackcanyonconsulting/jobs/7715282003 (Greenhouse; anonymous, no account created)",
+      "appliedAt": "2026-10-13",
+      "followUpAt": null,
+      "compensation": "no range posted → **$85,000** entered (his rule).",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "vvd",
+      "role": "Junior Product Engineer",
+      "status": "applying",
+      "arkStatus": "**PRE-FILLED, NOT submitted — parked for his ~1-minute finish.** Inline web form on the role page is pre-filled and the resume is attached; \"Submit application\" is disabled until the two blockers below are resolved. A live browser session still holds the pre-filled form.",
+      "channel": "direct",
+      "applyUrl": "https://vvd.world/careers/junior-product-engineer (inline form, no account/login required)",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "not posted anywhere on the listing — no salary field on the form; $85,000 fallback rule value unused.",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-15-vvd"
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "PerfectServe, Inc.",
+      "role": "Mobile Developer I",
+      "status": "applying",
+      "arkStatus": "**PREPARED, form filled, NOT submitted — parked for his input.** The live browser task filled every field and uploaded both PDFs, then correctly stopped: the form has TWO required free-text questions with no truthful answer in the answer bank, and per the standing stop conditions it did NOT submit and did NOT invent answers. Nothing committed externally. Blockers (only he can resolve):",
+      "channel": "direct",
+      "applyUrl": "https://job-boards.greenhouse.io/perfectserve/jobs/6188374004 (posting 6188374004, inline Greenhouse apply form, no account/login required)",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$75,000–$100,000 USD/yr posted → **$87,500** planned (midpoint, his rule)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "PerfectServe, Inc.",
+      "role": "Junior QA Engineer",
+      "status": "applying",
+      "arkStatus": "**PREPARED, form filled, NOT submitted — parked for his input.** The live browser task filled every field and uploaded both PDFs, then correctly stopped: the form has the SAME TWO required free-text questions as yesterday's Mobile Developer I form, with no truthful answer in the answer bank, and per the standing stop conditions it did NOT submit and did NOT invent answers. Nothing committed externally. Blockers (only he can resolve):",
+      "channel": "direct",
+      "applyUrl": "https://job-boards.greenhouse.io/perfectserve/jobs/6188132004 (posting 6188132004, inline Greenhouse apply form, no account/login required)",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$75,000–$115,000 USD/yr posted → **$95,000** entered (midpoint, his rule)",
+      "needsHuman": true,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": false,
+        "coverLetterMd": false,
+        "resumePdf": false,
+        "coverLetterPdf": false,
+        "packageDir": null
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "Utility Profit",
+      "role": "QA Engineer — Manual Testing & Automation",
+      "status": "applied",
+      "arkStatus": "**SUBMITTED** 2026-10-18 ~08:21 CT — Greenhouse confirmation page: \"Thank you for applying. Your application has been received. If there is a fit, someone will be getting back to you.\" Confirmation URL: https://job-boards.greenhouse.io/utilityprofit/jobs/4379597009/confirmation. No reference number displayed.",
+      "channel": "direct",
+      "applyUrl": "https://job-boards.greenhouse.io/utilityprofit/jobs/4379597009 (Greenhouse inline form, no account/login required)",
+      "appliedAt": "2026-10-18",
+      "followUpAt": null,
+      "compensation": "no range posted → $85,000 fallback planned, but the form had NO salary field, so nothing was entered",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-18-utilityprofit"
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "Fitmate Coach",
+      "role": "Junior Frontend Software Engineer",
+      "status": "applying",
+      "arkStatus": "**PREPARED, NOT YET SUBMITTED — ready for parent's browser submission.** Do NOT submit twice: if the parent's browser reports a confirmation, log it once; if Mashura's stalled task later completes, that is a separate company's submission, not a duplicate of this one.",
+      "channel": "startup-board",
+      "applyUrl": "https://wellfound.com/jobs/4622453-junior-frontend-software-engineer — Wellfound job page (apply route via Wellfound → employer's careers form; the parent's browser must confirm the actual apply form fields before submitting). Employer's own careers page also lists the role (careers.fitmatecoach.com/roles/junior-frontend-developer… — full URL truncated in every fetched source, NOT cited verbatim here; do not guess it).",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "Posted $80,000–$120,000 + bonus (employer's Hacker News \"Who's Hiring\" post, Oct 20) → **$100,000** midpoint per his rule, IF a salary field appears. Discrepancy noted: a freehire mirror shows $80,000–$110,000 (midpoint $95,000); the employer's own post range governs.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-10-30-fitmate"
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "ICF",
+      "role": "Junior Software Engineer (Entry level), full-time, Nationwide Remote Office (US99).",
+      "status": "applying",
+      "arkStatus": "**NOT SUBMITTED — POSTING CLOSED/FILLED, do NOT resubmit.** Browser task (browser-task:900de5c7-55ef-5793-8f7b-d780f6a9eac3, 2026-11-02 08:10–08:13 CT) stopped at step 1: the BuiltIn mirror itself states the job was removed 2026-09-25; ICF's Workday portal (R2603054) shows \"page doesn't exist\" and ICF careers shows \"the job you are trying to apply for has been filled\"; a requisition search returned no match. No form was opened, no files uploaded, no answers entered. Tailored ICF materials remain in `~/workspace/job-hunt/applications/2026-11-02-icf/` but are NOT an application. Replacement pick for today: SpotMe (see 2026-11-02-spotme).",
+      "channel": "direct",
+      "applyUrl": "ICF's own careers site (URL to be confirmed by the browser task); BuiltIn mirror: https://builtin.com/job/junior-software-engineer-entry-level-remote-us/11205957",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$67,355–$114,503 posted → **$90,929** midpoint per his rule, IF a salary field appears on the form.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-02-icf"
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "SpotMe",
+      "role": "Technical Support Engineer, full-time; support sits inside Engineering; 24/7 follow-the-sun team + on-call rotation.",
+      "status": "applying",
+      "arkStatus": "**PREPARED, browser submission task in flight** — live-browser task launched 2026-11-02 with tailored resume + cover letter. NOT confirmed submitted until that task reports an on-screen confirmation. Do NOT resubmit if it completes.",
+      "channel": null,
+      "applyUrl": "https://job-boards.greenhouse.io/spotme/jobs/7927352003",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$55,000–$65,000 posted → **$60,000** midpoint per his rule, IF a salary field appears on the form.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-02-spotme"
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "Constructive Dialogue Institute",
+      "role": "Software Engineer (Early Career), full-time.",
+      "status": "applying",
+      "arkStatus": "**PREPARED, browser submission task in flight** — live-browser task launched 2026-11-03 (browser-task:17d6b104-8330-5b67-980c-640ae89e1dda) with tailored resume + cover letter. NOT confirmed submitted until that task reports an on-screen confirmation. Do NOT resubmit if it completes.",
+      "channel": "direct",
+      "applyUrl": "CDI's own careers site (Recruitee, constructivedialogue.recruitee.com — exact job URL to be confirmed by the browser task). Mirror with full JD: https://techjobsforgood.com/jobs/36947/",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "$72,000–$82,000 posted → **$77,000** midpoint per his rule, IF a salary field appears on the form.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-03-cdi"
+      },
+      "source": "application-record"
+    },
+    {
+      "company": "Careway Health",
+      "role": "Software Engineer (Remote), full-time.",
+      "status": "applying",
+      "arkStatus": "**PREPARED, browser submission task in flight** — live-browser task launched 2026-11-04 with tailored resume + cover letter. NOT confirmed submitted until that task reports an on-screen confirmation. Do NOT resubmit if it completes.",
+      "channel": null,
+      "applyUrl": "https://jobs.ashbyhq.com/careway/f7bc5fce-abe3-490e-ab6b-d3eb1e7be423",
+      "appliedAt": null,
+      "followUpAt": null,
+      "compensation": "No range posted → **$85,000** fallback per his rule, IF a salary field appears on the form.",
+      "needsHuman": false,
+      "needsReview": false,
+      "hubFlags": [],
+      "materials": {
+        "resumeMd": true,
+        "coverLetterMd": true,
+        "resumePdf": true,
+        "coverLetterPdf": true,
+        "packageDir": "2026-11-04-careway"
+      },
+      "source": "application-record"
+    }
+  ]
+}
