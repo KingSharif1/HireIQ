@@ -22,7 +22,7 @@
 | `app/`, `components/`, `lib/`, `store/`, `types/` | Application code (what ships) |
 | `proxy.ts` | Next.js 16 auth proxy — session refresh + `/dashboard/*` guard |
 | `docs/SPEC.md` | Product & engineering spec v1.0 |
-| `docs/supabase/migrations/` | SQL migrations — run in Supabase SQL Editor |
+| `supabase/migrations/` | SQL migrations — run in Supabase SQL Editor |
 | `docs/scripts/` | UI audit (Playwright), dev utilities |
 | `docs/prototype/` | HTML design explorations (not wired to app) |
 | `docs/legacy/` | Archived v0 spec + old planning — [legacy/README.md](./legacy/README.md) |
@@ -102,13 +102,13 @@ npm run dev
 
 Run migrations **in order** in Supabase SQL Editor:
 
-1. `docs/supabase/migrations/001_initial_schema.sql`
-2. `docs/supabase/migrations/002_profile_data.sql`
-3. `docs/supabase/migrations/004_notifications.sql`
-4. `docs/supabase/migrations/005_job_status_and_versions.sql`
-5. `docs/supabase/migrations/006_change_decisions.sql`
-6. `docs/supabase/migrations/007_auth_profile_trigger.sql`
-7. `docs/supabase/migrations/008_github_integration.sql`
+1. `supabase/migrations/001_initial_schema.sql`
+2. `supabase/migrations/002_profile_data.sql`
+3. `supabase/migrations/004_notifications.sql`
+4. `supabase/migrations/005_job_status_and_versions.sql`
+5. `supabase/migrations/006_change_decisions.sql`
+6. `supabase/migrations/007_auth_profile_trigger.sql`
+7. `supabase/migrations/008_github_integration.sql`
 
 **Auth setup:** [AUTH.md](./AUTH.md)  
 **GitHub setup:** [GITHUB.md](./GITHUB.md) — redirect URLs, Google OAuth, troubleshooting.

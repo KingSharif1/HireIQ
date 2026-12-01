@@ -187,7 +187,7 @@ Legend: ✓ done · 🟡 partial · 🔴 not started
 
 ## Database (current)
 
-Migrations in `docs/supabase/migrations/` (001 → 024):
+Migrations in `supabase/migrations/` (001 → 031):
 
 | Table | Role |
 |-------|------|

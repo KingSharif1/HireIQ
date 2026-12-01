@@ -744,11 +744,14 @@
 
 **Choice:**
 - `main` = `app/`, `components/`, `lib/`, `store/`, `types/`, config
-- `docs/` = SPEC, session docs, `prototype/`, `scripts/`, `supabase/migrations/`
+- `docs/` = SPEC, session docs, `prototype/`, `scripts/`
+- `supabase/` = Supabase CLI config + migrations (moved from `docs/supabase/` 2026-12-01; 30 files, 001–031, no 003)
 
 **Tradeoff:** Migration path is `docs/supabase/migrations/` not conventional `supabase/` at root. Documented in README.
 
 **Revisit if:** We adopt Supabase CLI local dev and need standard `supabase/` layout — could symlink or move migrations back with `config.toml` only at root.
+
+**Update 2026-12-01 — REVERSED:** the revisit condition was met (job-hub work needs reviewed migrations to land somewhere standard). Migrations moved to `supabase/migrations/` (30 files, 001–031, no 003) with a minimal `supabase/config.toml` (`project_id = "wsbbgznobxhjefaqbniv"`). Files were NOT renamed to timestamp prefixes — all are already applied remotely except 026 (storage buckets, verified missing 2026-12-01) and the remote `schema_migrations` table tracks them by these names. All live references updated (README, docs/README, ARCHITECTURE, MIGRATIONS.md, notifications page, GO-LIVE, FEATURE-INVENTORY); `docs/TASKS.md` / `docs/CHANGELOG.md` history entries keep the old path as a record of where the files were at the time.
 
 ---
 

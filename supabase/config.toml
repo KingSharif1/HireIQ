@@ -1,0 +1,16 @@
+# Supabase CLI config — HireIQ
+# Project ref: wsbbgznobxhjefaqbniv (HIRE/Nami org, pvvfsbofskipkizosmyq)
+# Production: https://hireiq.kingsharif.com (Vercel project `hireiq`)
+#
+# Link a checkout with:
+#   supabase link --project-ref wsbbgznobxhjefaqbniv
+# (needs the owner's Supabase login; never run with a shared/CI credential)
+#
+# Migrations live in supabase/migrations/ (moved here from
+# docs/supabase/migrations/ on 2026-11-11 — standard CLI layout).
+# 001–024 are already applied remotely. Do NOT rename them to timestamp
+# prefixes: the remote schema_migrations table tracks them by these exact
+# names, and renaming would make the CLI try to re-apply them.
+# (There is no 003 — numbering skips from 002 to 004; that is original.)
+
+project_id = "wsbbgznobxhjefaqbniv"

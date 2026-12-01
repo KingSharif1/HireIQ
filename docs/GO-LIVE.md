@@ -21,8 +21,8 @@ Deployment details and the worker secret: `ARK/projects/hireiq/build-logs/2026-1
 
 ```bash
 # from the repo, via the Supabase CLI or the dashboard SQL editor
-# docs/supabase/migrations/028_credits.sql
-# docs/supabase/migrations/029_linkedin_referrals.sql
+# supabase/migrations/028_credits.sql
+# supabase/migrations/029_linkedin_referrals.sql
 ```
 
 - `028_credits.sql` — `credit_grants` + `credit_usages` + `debit_credits()` RPC (atomic can-afford debit).
