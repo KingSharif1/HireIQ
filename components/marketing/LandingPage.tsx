@@ -287,6 +287,31 @@ function ClosingFinale({ reduce }: { reduce: boolean }) {
             <span className="relative">Get started</span>
           </Link>
         </motion.div>
+
+        <motion.div
+          initial={reduce ? false : { opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.55, delay: 0.24, ease }}
+          className="mt-10"
+        >
+          <a
+            href="https://hireiq.kingsharif.com"
+            className="mx-auto flex w-fit flex-col items-center rounded-3xl bg-white px-8 pb-6 pt-7 text-center shadow-2xl shadow-teal-950/50 transition hover:shadow-teal-900/40"
+          >
+            <Image
+              src="/qr-ios.png"
+              alt="QR code to open HireIQ on your iPhone"
+              width={180}
+              height={180}
+              className="h-[180px] w-[180px]"
+            />
+            <span className="font-display mt-4 text-lg font-semibold text-slate-900">
+              Open HireIQ on iPhone
+            </span>
+            <span className="mt-1 text-sm text-slate-500">Scan with your camera</span>
+          </a>
+        </motion.div>
       </div>
     </section>
   )
