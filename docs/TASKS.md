@@ -13,6 +13,15 @@ Files changed: [list]
 
 ---
 
+## Task 173 — Today home and own-key default
+Status: DONE
+Owner: this session
+Scope: dashboard home, setup gate, AI key default, surfacing built agent pieces without production flag or secret changes
+Result: `/dashboard` is Today (approve leads, copy referral drafts, follow-ups, asked/referred and in-conversation counts). Setup requires a saved key when `ai_key_source` is `byok`. Migration 032 changes the new-row default to `byok` and was not applied. Existing `hireiq` rows are untouched. Scout and Referrals routes are reachable from Today; nav and job-detail auto-apply still follow `NEXT_PUBLIC_V2_SURFACES`. No MCP connector, no schedule, no auto-send.
+Files changed: see CHANGELOG 2026-12-17
+
+---
+
 ## Task 172 — v1 core reliability
 Status: DONE
 Owner: this session

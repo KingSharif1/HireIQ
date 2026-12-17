@@ -152,8 +152,9 @@ export function AiSettingsPanel() {
         <div>
           <h2 className="text-sm font-semibold text-foreground">Who pays for Claude</h2>
           <p className="text-xs text-muted-foreground mt-1">
-            Use HireIQ’s key until credits run out, or paste your own Anthropic key. Your key is
-            encrypted and never sent back to the browser.
+            Paste your own Anthropic key so usage bills your account. A choice already saved on
+            this account stays until you change it. Your key is encrypted and never sent back to
+            the browser. Removing a key does not switch you onto HireIQ’s key.
           </p>
         </div>
         <div className="grid gap-2">

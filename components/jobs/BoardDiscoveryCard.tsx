@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
@@ -28,6 +29,7 @@ interface DiscoverResponse {
  * instead of adding them one URL at a time.
  */
 export function BoardDiscoveryCard({ onImported }: { onImported?: () => void }) {
+  const router = useRouter()
   const [input, setInput] = useState('')
   const [busy, setBusy] = useState<'preview' | 'import' | null>(null)
   const [result, setResult] = useState<DiscoverResponse | null>(null)
@@ -57,7 +59,10 @@ export function BoardDiscoveryCard({ onImported }: { onImported?: () => void }) 
         return
       }
       setResult(json)
-      if (!dryRun) onImported?.()
+      if (!dryRun) {
+        onImported?.()
+        router.refresh()
+      }
     } catch {
       setError('Could not reach the server.')
     } finally {

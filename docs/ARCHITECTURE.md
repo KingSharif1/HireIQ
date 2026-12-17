@@ -1,6 +1,6 @@
 # HireIQ Architecture
 
-**Last updated:** 2026-09-17 (Task 167 job detail UX + Sonnet 5 defaults — [DECISIONS.md](./DECISIONS.md))
+**Last updated:** 2026-12-17 (Today home + own-key default — [DECISIONS.md](./DECISIONS.md))
 **Spec:** [SPEC.md](./SPEC.md) v1.0  
 **Production:** https://hireiq.kingsharif.com (Vercel · GitHub `KingSharif1/HireIQ`)
 
@@ -17,7 +17,7 @@ Cover letter, outreach, and interview prep exist in the codebase but are **out o
 
 | Place | Route | Notes |
 |-------|--------|-------|
-| Dashboard | `/dashboard` | Hub tiles (teal shell) |
+| Today | `/dashboard` | One home: jobs to approve, drafts to send, follow-ups due, what worked. Setup first when a `byok` account has no saved key. |
 | Applications | `/dashboard/tracker` | Teal tracker — leave alone |
 | Profile | `/dashboard/profile` | **Master resume + autofill identity** — one section at a time |
 | Resume Builder | `/dashboard/builder` | One source upload + tailored **folders by job** (versions inside) |

@@ -2,7 +2,8 @@
 
 export const dynamic = 'force-dynamic'
 
-import { useState } from 'react'
+import { Suspense, useState } from 'react'
+import { useSearchParams } from 'next/navigation'
 import { ResumeUploader } from '@/components/resume/ResumeUploader'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -18,6 +19,16 @@ import { readNdjsonResponse } from '@/lib/ai/ndjson-stream'
 type UploadState = 'idle' | 'uploading' | 'parsing' | 'done' | 'error'
 
 export default function UploadResumePage() {
+  return (
+    <Suspense fallback={<div className="mx-auto max-w-xl px-4 py-8 text-sm text-muted-foreground">Loading…</div>}>
+      <UploadResumeForm />
+    </Suspense>
+  )
+}
+
+function UploadResumeForm() {
+  const fromToday = useSearchParams().get('from') === 'today'
+  const backHref = fromToday ? '/dashboard' : '/dashboard/builder'
   const [file, setFile] = useState<File | null>(null)
   const [title, setTitle] = useState('')
   const [state, setState] = useState<UploadState>('idle')
@@ -233,14 +244,23 @@ export default function UploadResumePage() {
 
         <div className="flex gap-3">
           <Button variant="outline" asChild>
-            <Link href="/dashboard/builder">Back to files</Link>
+            <Link href={backHref}>{fromToday ? 'Back to Today' : 'Back to files'}</Link>
           </Button>
-          <Button asChild className="flex-1">
-            <Link href="/dashboard/profile">
-              <span>Open profile</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </Button>
+          {fromToday ? (
+            <Button asChild className="flex-1">
+              <Link href="/dashboard">
+                <span>Continue</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </Button>
+          ) : (
+            <Button asChild className="flex-1">
+              <Link href="/dashboard/profile">
+                <span>Open profile</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </Button>
+          )}
         </div>
       </div>
     )
@@ -249,7 +269,7 @@ export default function UploadResumePage() {
   return (
     <div className="max-w-xl mx-auto px-4 py-8">
       <div className="flex items-center gap-3 mb-6">
-        <Link href="/dashboard/builder" className="text-muted-foreground hover:text-foreground">
+        <Link href={backHref} className="text-muted-foreground hover:text-foreground">
           <ChevronLeft className="w-5 h-5" />
         </Link>
         <div>

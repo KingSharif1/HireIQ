@@ -24,7 +24,14 @@ function overdueLabel(daysUntilDue: number): string {
  * Data is computed on the server with lib/applications/follow-ups.ts; this
  * component only handles the snooze/dismiss interaction.
  */
-export function FollowUpsPanel({ initialDue }: { initialDue: FollowUpItemView[] }) {
+export function FollowUpsPanel({
+  initialDue,
+  embedded = false,
+}: {
+  initialDue: FollowUpItemView[]
+  /** Today already has a section heading, so drop the outer offset. */
+  embedded?: boolean
+}) {
   const [items, setItems] = useState<FollowUpItemView[]>(initialDue)
   const [busyId, setBusyId] = useState<string | null>(null)
   const [openDraftId, setOpenDraftId] = useState<string | null>(null)
@@ -49,7 +56,7 @@ export function FollowUpsPanel({ initialDue }: { initialDue: FollowUpItemView[] 
   }
 
   return (
-    <section className="mt-3 rounded-xl border border-brand-amber/30 bg-brand-amber/10 p-4">
+    <section className={embedded ? 'rounded-xl border border-brand-amber/30 bg-brand-amber/10 p-4' : 'mt-3 rounded-xl border border-brand-amber/30 bg-brand-amber/10 p-4'}>
       <div className="mb-3 flex items-center justify-between gap-2">
         <h2 className="text-sm font-semibold">
           {items.length} follow-up{items.length === 1 ? '' : 's'} due
