@@ -55,7 +55,7 @@ export function Sidebar({ profile, unreadCount = 0 }: SidebarProps) {
         <Link
           href="/dashboard"
           className="mb-5 flex h-10 w-10 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl shadow-lg shadow-teal-950/40 ring-1 ring-white/10 transition hover:ring-teal-400/40"
-          aria-label="HireIQ Home"
+          aria-label="Today"
         >
           <Image src="/logo.svg" alt="" width={40} height={40} className="h-10 w-10" />
         </Link>

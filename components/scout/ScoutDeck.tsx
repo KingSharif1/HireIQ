@@ -21,7 +21,14 @@ function hostOf(url: string): string {
   }
 }
 
-export function ScoutDeck({ initialLeads }: { initialLeads: ScoutLead[] }) {
+export function ScoutDeck({
+  initialLeads,
+  presentation = 'deck',
+}: {
+  initialLeads: ScoutLead[]
+  /** `queue` is the Today list. `deck` is the full-screen swipe stack. */
+  presentation?: 'deck' | 'queue'
+}) {
   const [leads, setLeads] = useState<ScoutLead[]>(initialLeads)
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState<{ text: string; href?: string; tone: 'ok' | 'error' } | null>(null)
@@ -63,6 +70,7 @@ export function ScoutDeck({ initialLeads }: { initialLeads: ScoutLead[] }) {
   const topRef = useRef(top)
   topRef.current = top
   useEffect(() => {
+    if (presentation !== 'deck') return
     function onKey(e: KeyboardEvent) {
       const t = e.target as HTMLElement | null
       if (t && /^(input|textarea|select)$/i.test(t.tagName)) return
@@ -74,7 +82,11 @@ export function ScoutDeck({ initialLeads }: { initialLeads: ScoutLead[] }) {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [busy, decide])
+  }, [busy, decide, presentation])
+
+  if (presentation === 'queue') {
+    return <LeadQueue leads={leads} busy={busy} notice={notice} onDecide={decide} />
+  }
 
   if (!top) return <EmptyDeck notice={notice} />
 
@@ -109,6 +121,87 @@ export function ScoutDeck({ initialLeads }: { initialLeads: ScoutLead[] }) {
       </div>
       <p className="text-center text-xs text-muted-foreground">Keyboard: left arrow skips, right arrow keeps, down arrow saves for later.</p>
 
+      <Notice notice={notice} />
+    </div>
+  )
+}
+
+function LeadQueue({
+  leads,
+  busy,
+  notice,
+  onDecide,
+}: {
+  leads: ScoutLead[]
+  busy: boolean
+  notice: { text: string; href?: string; tone: 'ok' | 'error' } | null
+  onDecide: (lead: ScoutLead, decision: Decision) => Promise<boolean>
+}) {
+  if (leads.length === 0) {
+    return (
+      <div className="rounded-2xl border border-dashed border-border px-4 py-5 text-sm text-muted-foreground">
+        <p>No jobs waiting for a yes or no.</p>
+        <p className="mt-1">Paste a link above, or import a company board further down.</p>
+        <Notice notice={notice} />
+      </div>
+    )
+  }
+
+  return (
+    <div className="flex flex-col gap-3">
+      <p className="text-sm text-muted-foreground" aria-live="polite">
+        {leads.length} to review, highest fit first.
+      </p>
+      <ul className="flex flex-col gap-2">
+        {leads.map((lead) => (
+          <li key={lead.id} className="rounded-xl border border-border bg-card px-4 py-3">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div className="min-w-0">
+                <p className="text-sm font-medium text-foreground [overflow-wrap:anywhere]">{lead.title}</p>
+                <p className="text-xs text-muted-foreground [overflow-wrap:anywhere]">
+                  {[lead.company, lead.location ?? (lead.remote ? 'Remote' : null), SOURCE_LABEL[lead.source]]
+                    .filter(Boolean)
+                    .join(' · ')}
+                </p>
+                {lead.safety_blocked ? (
+                  <p className="mt-1 text-xs text-red-600">Hidden instructions in the posting. Approve stays off.</p>
+                ) : null}
+              </div>
+              <div className="flex shrink-0 items-center gap-2">
+                {lead.fit_score !== null ? (
+                  <span className={cn('text-lg font-semibold tabular-nums', scoreColor(lead.fit_score))}>
+                    {lead.fit_score}
+                  </span>
+                ) : null}
+                <Button
+                  size="sm"
+                  variant="outline"
+                  disabled={busy}
+                  onClick={() => void onDecide(lead, 'skip')}
+                >
+                  Skip
+                </Button>
+                <Button
+                  size="sm"
+                  variant="ghost"
+                  disabled={busy}
+                  onClick={() => void onDecide(lead, 'later')}
+                >
+                  Later
+                </Button>
+                <Button
+                  size="sm"
+                  variant="success"
+                  disabled={busy || lead.safety_blocked}
+                  onClick={() => void onDecide(lead, 'like')}
+                >
+                  Approve
+                </Button>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
       <Notice notice={notice} />
     </div>
   )

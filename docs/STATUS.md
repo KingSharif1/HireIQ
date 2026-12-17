@@ -1,17 +1,17 @@
 # HireIQ Status
 
-**As of:** 2026-10-08
-**Branch:** `cursor/v1-core-reliability-342b` (draft PR; not merged) · **Production:** https://hireiq.kingsharif.com
-**Tests:** typecheck, lint, vitest, and `next build` are the CI gate (`.github/workflows/ci.yml`) · extension **v0.9.9** · Tasks **162, 164–172** DONE
+**As of:** 2026-12-17
+**Branch:** `cursor/today-home-own-key-9a85` (PR for review; not merged) · **Production:** https://hireiq.kingsharif.com
+**Tests:** typecheck, lint, vitest, and `next build` are the CI gate (`.github/workflows/ci.yml`) · extension **v0.9.9** · Tasks **162, 164–173** DONE
 
 ## Session handoff
 
 | | |
 |--|--|
-| **Working on** | Idle — **172** (v1 core reliability) is in a draft PR for review |
+| **Working on** | **173** Today home — branch open for review, not merged, not deployed |
 | **Parallel** | Clear |
-| **Blocked** | Owner: production Trigger.dev key on Vercel, `npm run trigger:deploy`, Trigger.dev env vars, migrations **025** and **026**. Also Google `gmail.readonly` and Cloud Run apply worker (v2). |
-| **Next** | After merge: production tailor smoke (sign in → upload → job URL → tailor → export → tracker). Then Cloud Run · Task 147 |
+| **Blocked** | Owner: apply migration **032** when new accounts should default to their own key (not applied). Also production Trigger.dev key on Vercel, `npm run trigger:deploy`, Trigger.dev env vars, migrations **025** and **026**. Google `gmail.readonly` and Cloud Run apply worker (v2). |
+| **Next** | Review the Today PR. Apply 032 only when ready — it does not rewrite existing `ai_key_source` rows. Then production tailor smoke. |
 | **Roadmap** | [TAILOR-EDIT.md](./TAILOR-EDIT.md) · [TAILOR-QUALITY.md](./TAILOR-QUALITY.md) · [GITHUB.md](./GITHUB.md) · [AUTO-APPLY.md](./AUTO-APPLY.md) |
 
 **Job detail (Applications):** Overview CTAs clearer; Job description rejects glued ATS chrome as bullets; Q&A tab = Tailor gaps + Form answers (not on Activity); Email shows Synced / HireIQ address / Forwarded; Auto-apply shows **setup needed** when `APPLY_WORKER_URL`+secret unset. **Defaults:** strong = Sonnet 5, fast = Haiku 4.5. Master Profile hub remains locked ([PROFILE-MASTER.md](./PROFILE-MASTER.md)).
@@ -40,6 +40,7 @@
 | Forward-to-save (Task 115) | ✓ Address + webhook; needs one forwarded posting smoke |
 | Chrome extension | 🟡 **v0.9.9** · GH/Lever/Ashby/Workday · EXTENSION.md |
 | Gmail sync | 🟡 **Task 114** | History API; prod OAuth + smoke |
+| Today home | ✓ **173** — `/dashboard` gathers leads, referral drafts, follow-ups, asked/referred counts. Migration **032** not applied |
 | Settings | ✓ `/dashboard/settings` — AI, tracking, GitHub, password, delete |
 | Mask reply-relay | ✓ **Task 140** — Reply via HireIQ on Email tab |
 | Auto-apply (Sprout-like) | ✓ **157** CTA · **148** Cloud Run code · **167** honesty gate · deploy still ops |
@@ -67,7 +68,7 @@ Legend: ✓ done · 🟡 in progress · 🔴 not started · 🔭 planned
 | Resend webhook smoke | User | Secret set; redeploy + send test to masked address |
 | Cloud Run apply worker | User / eng | Set `APPLY_WORKER_URL` + `APPLY_WORKER_SECRET` — [CLOUD-RUN-APPLY.md](./CLOUD-RUN-APPLY.md) |
 
-Migrations 001–**024** applied remotely. **025** (portal password ciphertext comment) and **026** (storage buckets) are in the repo and still need to be applied — see [supabase/MIGRATIONS.md](./supabase/MIGRATIONS.md).
+Migrations 001–**024** applied remotely. **025** (portal password ciphertext comment) and **026** (storage buckets) are in the repo and still need to be applied. **032** (new accounts default to `byok`) is in the repo and was not applied — see [MIGRATIONS.md](../supabase/MIGRATIONS.md).
 
 ## v1 core reliability (2026-10-08)
 

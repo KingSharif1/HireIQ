@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { effectiveModels } from '@/lib/ai/models'
+import { readAiKeySource } from '@/lib/ai/key-default'
 import { loadUsageSummary } from '@/lib/ai/usage'
 
 export const runtime = 'nodejs'
@@ -18,7 +19,7 @@ export async function GET() {
     .eq('id', user.id)
     .maybeSingle()
 
-  const keySource = profile?.ai_key_source === 'byok' ? 'byok' : 'hireiq'
+  const keySource = readAiKeySource(profile?.ai_key_source)
   const models = effectiveModels(keySource, {
     strong: profile?.ai_model_strong,
     fast: profile?.ai_model_fast,

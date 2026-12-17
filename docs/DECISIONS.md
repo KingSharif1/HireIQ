@@ -1,5 +1,21 @@
 # HireIQ Decisions
 
+## 2026-12-17 — Today is the home; new accounts default to their own key
+
+**Context:** The product is mostly for King, and friends should be able to use it on their own Anthropic key. Scout, referrals, board discovery, and hosted auto-apply are built but hidden behind `NEXT_PUBLIC_V2_SURFACES`, which is not set in Vercel. Networking must stay draft-only. An outside MCP connector is still an open question.
+
+**Locks:**
+- `/dashboard` is Today. It gathers jobs to approve, referral drafts, follow-ups due, and counts already stored (referral asked/referred, tracker screening/interviewing). No strategy tag and no interview-outcome model.
+- A `byok` account with no saved key sees setup (paste `sk-ant-…`) before Today. An existing `hireiq` choice is left alone and skips that step. A missing resume is a card on Today, not a lock.
+- Today links the built agent pieces in code. Scout and Referrals routes no longer redirect when the flag is off. Nav items, the add-job board card, and the job-detail auto-apply button still use `NEXT_PUBLIC_V2_SURFACES`. Do not set that flag in Vercel from this change.
+- Clearing a key stays on `byok` unless the user explicitly chose HireIQ’s key.
+- Migration 032 sets `profiles.ai_key_source` default to `byok` for new rows only. It was not applied. Existing rows, including King’s `hireiq`, are not updated.
+- No morning cron, no auto-DM, no MCP server for Muse, Grok Bot, or Duet.
+
+**Tradeoff:** Until 032 is applied, Postgres still defaults new accounts to `hireiq`, so the setup gate does not appear for them. Friends created before the migration must switch keys in Settings → AI, or the migration must be applied first.
+
+**Revisit if:** King wants the shared key to remain the default, or wants a scheduled morning run after the apply worker is configured.
+
 ## 2026-09-18 — GitHub = CS evidence library; link carefully, enrich boldly
 
 **Context:** First user is CS; GitHub holds most real work. Goal is not aggressive auto-linking — it’s a durable **evidence library** so tailor/profile can fill forgotten skills/tools/projects without the user reconstructing memory by hand.

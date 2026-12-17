@@ -17,8 +17,8 @@ export const ALL_NAV: NavItem[] = [
   {
     href: '/dashboard',
     icon: Home,
-    label: 'Dashboard',
-    shortLabel: 'Home',
+    label: 'Today',
+    shortLabel: 'Today',
     match: (p) => p === '/dashboard',
   },
   {
@@ -68,5 +68,5 @@ export function navFor(v2Enabled: boolean): NavItem[] {
   return ALL_NAV.filter((item) => v2Enabled || !item.v2)
 }
 
-/** Primary rail for this build: v1 = Dashboard, Applications, Profile, Resume Builder. */
+/** Primary rail for this build: v1 = Today, Applications, Profile, Resume Builder. */
 export const PRIMARY_NAV: NavItem[] = navFor(V2_SURFACES_ENABLED)

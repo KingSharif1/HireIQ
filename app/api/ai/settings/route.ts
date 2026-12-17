@@ -8,6 +8,7 @@ import {
   isAllowedAiModel,
 } from '@/lib/ai/models'
 import { encryptSecret, last4 } from '@/lib/crypto/secret'
+import { keySourceAfterClear, readAiKeySource } from '@/lib/ai/key-default'
 
 export const runtime = 'nodejs'
 
@@ -27,7 +28,7 @@ export async function GET() {
     .eq('id', user.id)
     .maybeSingle()
 
-  const keySource = profile?.ai_key_source === 'byok' ? 'byok' : 'hireiq'
+  const keySource = readAiKeySource(profile?.ai_key_source)
   const { strong: modelStrong, fast: modelFast } = effectiveModels(keySource, {
     strong: profile?.ai_model_strong,
     fast: profile?.ai_model_fast,
@@ -73,7 +74,7 @@ export async function PATCH(request: Request) {
     .eq('id', user.id)
     .maybeSingle()
   const effectiveKeySource =
-    body.keySource ?? (currentProfile?.ai_key_source === 'byok' ? 'byok' : 'hireiq')
+    body.keySource ?? readAiKeySource(currentProfile?.ai_key_source)
 
   if (effectiveKeySource === 'byok') {
     if (body.modelStrong) {
@@ -94,7 +95,9 @@ export async function PATCH(request: Request) {
   if (body.clearKey) {
     await admin.from('user_ai_secrets').delete().eq('user_id', user.id)
     patch.anthropic_key_last4 = null
-    if (body.keySource !== 'hireiq') patch.ai_key_source = 'hireiq'
+    // Stay on the user's own key unless they explicitly chose HireIQ's.
+    // Clearing must not drop a friend onto the shared key.
+    patch.ai_key_source = keySourceAfterClear(body.keySource)
   } else if (typeof body.apiKey === 'string' && body.apiKey.trim()) {
     const key = body.apiKey.trim()
     if (!looksLikeAnthropicKey(key)) {
@@ -112,7 +115,7 @@ export async function PATCH(request: Request) {
     patch.anthropic_key_last4 = last4(key)
   }
 
-  if (patch.ai_key_source === 'byok') {
+  if (patch.ai_key_source === 'byok' && !body.clearKey) {
     const { data: secret } = await admin
       .from('user_ai_secrets')
       .select('user_id')

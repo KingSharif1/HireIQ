@@ -1,5 +1,17 @@
 # HireIQ Changelog
 
+## 2026-12-17 — Today home, own-key setup, new-account key default
+
+**What:** `/dashboard` is now Today: jobs to approve (scout queue), referral drafts to copy and log as sent, follow-ups due, and referral asked/referred plus tracker “in conversation” counts. A `byok` account with no saved key must paste an Anthropic key before that home. A missing resume is a card on Today, not a second lock. Board import, the scout deck, referrals, and per-job hosted auto-apply are reachable from Today without `NEXT_PUBLIC_V2_SURFACES`. The nav items and the job-detail auto-apply button still follow that flag. Removing a key no longer switches the account onto HireIQ’s shared key unless the user chose that key. Migration `032` changes the column default for new profiles to `byok` and does not rewrite existing rows. It was not applied.
+
+**Files:** `app/dashboard/page.tsx`, `components/home/{HomeTiles,SetupGate,TodayDrafts}.tsx`, `components/scout/ScoutDeck.tsx`, `components/jobs/{BoardDiscoveryCard,detail/AutoApplyWithHireIQ}.tsx` (reuse), `components/tracker/FollowUpsPanel.tsx`, `app/dashboard/{scout,referrals,resume/upload}/page.tsx`, `app/api/ai/{settings,usage}/route.ts`, `lib/ai/{runtime,key-default}.ts`, `lib/home/today.ts`, `lib/features.ts`, `components/shared/{primary-nav,Sidebar}.tsx`, `components/settings/AiSettingsPanel.tsx`, `supabase/migrations/032_ai_key_source_default_byok.sql`, tests, docs
+
+**Why:** King wants one home and friends on their own Anthropic key, without turning on hidden production flags or spending his key.
+
+**Decisions:** Today reuses scout, referral, follow-up, and auto-apply pieces. No strategy tag. No morning schedule. No MCP connector. Networking stays draft-only.
+
+**Next:** Apply migration 032 when ready. It does not change King’s saved `hireiq` row. Until then, new accounts still default to HireIQ’s key in Postgres.
+
 ## 2026-10-08 — v1 core reliability
 
 **What:** Tailor runs no longer sit in Queued when Vercel only has a Trigger.dev development key. `kickTailorWorker` enqueues only when the key can reach a worker (`tr_prod_` / `tr_stg_` anywhere, or `tr_dev_` off Vercel with `npm run trigger:dev`). Otherwise the phase runs in-process with route `maxDuration` 300. If enqueue throws, the same in-process fallback runs; if that cannot be scheduled, the run row is marked failed with a user-facing message. A rewrite that comes back empty, broken markdown, or JSON is retried once. New-grad and early-career postings are not labeled Intern. Greenhouse scrapes prefer a real company name over the board slug. Export polish strips literal `**` and drops dash-only education dates. Portal passwords are encrypted with the existing AES-256-GCM helper; old plaintext rows still read. `/dev` returns 404 in production. Unset `CRON_SECRET` makes `/api/cron/gmail-sync` a 200 skip. Migrations 025 (column comment) and 026 (resumes + exports buckets) are in the repo. GitHub Actions runs typecheck, lint, vitest, and build. React Compiler hook lints that would force behavior changes are off so `npm run lint` passes.

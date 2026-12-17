@@ -1,5 +1,4 @@
 import { redirect } from 'next/navigation'
-import { V2_SURFACES_ENABLED } from '@/lib/features'
 import { createClient } from '@/lib/supabase/server'
 import { Suspense } from 'react'
 import { ReferralsPage } from '@/components/referrals/ReferralsPage'
@@ -8,7 +7,7 @@ import type { LinkedInConnection, ReferralStage } from '@/types'
 export const dynamic = 'force-dynamic'
 
 export default async function DashboardReferralsPage() {
-  if (!V2_SURFACES_ENABLED) redirect('/dashboard/tracker')
+  // Reachable from Today without NEXT_PUBLIC_V2_SURFACES. The nav item stays behind that flag.
   const supabase = await createClient()
   const {
     data: { user },

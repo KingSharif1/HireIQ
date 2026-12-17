@@ -18,6 +18,7 @@ Apply in numeric order on the remote project (`wsbbgznobxhjefaqbniv`). Use Supab
 | **029** | `029_linkedin_referrals.sql` | **Applied** (2026-11-23) | `linkedin_connections` + `referral_contacts` + `referral_outreach`. |
 | **030** | `030_application_status_screen_skipped.sql` | **Applied** (2026-11-23) | `screening` + `skipped` application statuses. |
 | **031** | `031_revoke_trigger_fn_execute.sql` | **Applied** (2026-11-23) | Revokes EXECUTE on `rls_auto_enable` / `set_updated_at` from anon/authenticated. |
+| **032** | `032_ai_key_source_default_byok.sql` | **Not applied** | `ALTER COLUMN ai_key_source SET DEFAULT 'byok'`. Does not update existing rows. Apply manually when new accounts should stop inheriting HireIQ’s key. |
 
 ## Apply 026
 
